@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <!-- App Logo -->
+        <ImageView
+            android:id="@+id/loginLogo"
+            android:layout_width="155dp"
+            android:layout_height="127dp"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="App Logo"
+            android:src="@drawable/conof" />
+
+        <!-- Greeting Text -->
+
+        <!-- Email Input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="Hello, User!"
+            android:textColor="#4DB6AC"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etEmailLogin"
+            android:hint="Email Address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/edit_text_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#90A4AE" />
+
+        <!-- Password Input -->
+        <EditText
+            android:id="@+id/etPasswordLogin"
+            android:hint="Password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:inputType="textPassword"
+            android:background="@drawable/edit_text_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#90A4AE" />
+
+        <!-- Role Spinner -->
+        <Spinner
+            android:id="@+id/spinnerRoleLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#4DB6AC"
+            android:theme="@style/ThemeOverlay.AppCompat.Light"
+            android:popupBackground="#E3F2FD"
+            android:minHeight="48dp"
+            android:padding="8dp" />
+
+        <!-- Login Button -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#4DB6AC"
+            android:minHeight="48dp"
+            android:text="Login"
+            android:textColor="#FFFFFF" />
+
+        <!-- Navigation to Signup -->
+        <TextView
+            android:id="@+id/tvGoToSignup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:minHeight="48dp"
+            android:text="Don't have an account? Sign Up"
+            android:textColor="#4DB6AC"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>

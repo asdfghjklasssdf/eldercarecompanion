@@ -1,0 +1,344 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="#66DDE2FB"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:background="#4DB6AC"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- 🔹 Title for AppBar (Elder Care) -->
+        <TextView
+            android:id="@+id/titleAppbar"
+            android:text="Elder Care"
+            android:textColor="#ffffff"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btnEmergency"
+            android:text="@string/button_emergency"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D32F2F"
+            android:layout_marginStart="8dp"
+            android:layout_width="48dp"
+            android:layout_height="48dp" />
+
+        <Button
+            android:id="@+id/btnLanguage"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="#B5C1C7"
+            android:text="@string/button_language"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+    <!-- ✅ AppBar -->
+
+    <!-- 🔹 Dashboard title at bottom -->
+
+
+    <!-- ✅ Quote Card -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:elevation="8dp"
+        app:cardCornerRadius="16dp"
+        android:backgroundTint="#FFFFFF">
+
+        <ViewFlipper
+            android:id="@+id/thoughtFlipper"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autoStart="true"
+            android:flipInterval="3000"
+            android:inAnimation="@android:anim/slide_in_left"
+            android:outAnimation="@android:anim/slide_out_right"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/thought_1"
+                android:textSize="18sp"
+                android:textColor="#4B4B4B"
+                android:gravity="center"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/thought_2"
+                android:textSize="18sp"
+                android:textColor="#4B4B4B"
+                android:gravity="center"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/thought_3"
+                android:textSize="18sp"
+                android:textColor="#4B4B4B"
+                android:gravity="center"
+                android:textStyle="bold" />
+        </ViewFlipper>
+    </androidx.cardview.widget.CardView>
+
+    <!-- ✅ Scrollable List -->
+    <TextView
+        android:id="@+id/titleDashboard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="@string/title_dashboard"
+        android:textColor="#4DB6AC"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:gravity="center_horizontal"
+            android:background="#FFFFFF">
+
+            <!-- Greeting + Date -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingBottom="8dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/greetingText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/text_greeting"
+                    android:textSize="18sp"
+                    android:textColor="#000000"
+                    android:textStyle="bold"
+                    android:layout_weight="1" />
+
+                <TextView
+                    android:id="@+id/dateText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/text_date"
+                    android:textSize="16sp"
+                    android:textColor="#4B4B4B" />
+            </LinearLayout>
+
+            <!-- Tip of the Day -->
+            <TextView
+                android:id="@+id/tipOfDay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:background="#FFF9C4"
+                android:textColor="#333333"
+                android:text="@string/text_tip"
+                android:textSize="16sp"
+                android:textStyle="italic"
+                android:layout_marginBottom="12dp" />
+
+
+            <!-- Mood Line -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:alignmentMode="alignMargins"
+                android:columnCount="2"
+                android:padding="16dp"
+                android:rowCount="3"
+                android:useDefaultMargins="true">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnReminder"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/button_reminder"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="#4DB6AC"
+                    app:cornerRadius="16dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnBox1"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/button_box1"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="#4DB6AC"
+                    app:cornerRadius="16dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnBox2"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/button_box2"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="#4DB6AC"
+                    app:cornerRadius="16dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnBox3"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/button_boxpro"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="#4DB6AC"
+                    app:cornerRadius="16dp" />
+
+                <!-- 🔹 btnBox4 as Full Width Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnBox4"
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:layout_columnSpan="2"
+                    android:text="@string/chatcomuu"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="#4DB6AC"
+                    app:cornerRadius="20dp" />
+
+                <!-- 🔹 btnCheckIn as Floating Action Button -->
+
+            </GridLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:layout_marginBottom="80dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/text_feeling_question"
+                    android:textSize="16sp"
+                    android:layout_marginEnd="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/text_feelings"
+                    android:textSize="20sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/btnCheckIn"
+        android:paddingHorizontal="20dp"
+        android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom|end"
+    android:layout_margin="20dp"
+    android:contentDescription="Add Doctor"
+    android:src="@android:drawable/ic_input_add"
+    app:tint="@android:color/white"
+    app:backgroundTint="#4DB6AC" />
+
+
+    <!-- ✅ Bottom Nav -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#4DB6AC"
+        android:elevation="8dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <ImageView
+            android:id="@+id/nav_home"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/nav_home"
+            android:scaleType="fitCenter"
+            android:src="@drawable/home"
+            android:tint="#ffffff" />
+
+        <ImageView
+            android:id="@+id/nav_medicine"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/nav_medicine"
+            android:scaleType="fitCenter"
+            android:src="@drawable/medicine"
+            android:tint="#ffffff" />
+
+        <ImageView
+            android:id="@+id/nav_calendar"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/nav_calendar"
+            android:scaleType="fitCenter"
+            android:src="@drawable/appointment"
+            android:tint="#ffffff" />
+
+        <ImageView
+            android:id="@+id/nav_users"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/nav_users"
+            android:scaleType="fitCenter"
+            android:src="@drawable/option"
+            android:tint="#ffffff" />
+
+        <ImageView
+            android:id="@+id/nav_settings"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/nav_settings"
+            android:scaleType="fitCenter"
+            android:src="@drawable/account"
+            android:tint="#ffffff" />
+    </LinearLayout>
+
+</LinearLayout>

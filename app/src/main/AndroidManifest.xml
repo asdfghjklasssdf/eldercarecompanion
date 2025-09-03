@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="true" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+
+    <!-- Optional: Camera access for image capture -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- 💬 Add ChatActivity -->
+
+    <!-- 🧠 Optional: CommunitySupportActivity -->
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM"/>
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/conof"
+        android:label="eldercarecompanion"
+        android:roundIcon="@drawable/conof"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ElderCareCompanion"
+        tools:targetApi="31"
+        tools:replace="android:label">
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+        <activity android:name=".CaregiverReminderActivity" />
+        <activity android:name=".CaregiverReminderListActivity" />
+        <activity android:name=".NutritionTipsActivity" />
+<activity android:name="ExercisePlansActivity"/>
+        <activity android:name=".DoctorAppointmentListActivity" />
+<activity android:name="AllDoctorAppointmentsActivity"></activity>
+        <activity android:name=".caregiverDashboardActivity" />
+        <activity android:name=".familyDashboardActivity" />
+        <activity android:name=".patientDashboardActivity" />
+        <activity android:name=".DoctorProfileActivity" />
+        <activity android:name=".ChatBotActivity" />
+        <activity android:name=".HealthPredictorActivity" />
+        <activity android:name=".HealthFormActivity" />
+        <!-- Alarm Broadcast Receiver -->
+        <receiver
+            android:name=".CaregiverAlarmReceiver"
+            android:exported="true" />
+
+        <!-- Optionally restore alarms on reboot -->
+        <receiver
+            android:enabled="true"
+            android:exported="true"
+            android:name=".BootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+        <!-- Firebase Messaging Service (Your Custom One) -->
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+        <activity android:name=".AdminManageUsersActivity" />
+        <activity android:name=".AdminMonitorActivity" />
+        <receiver android:name=".ReminderBroadcastReceiver" />
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".SignUpActivity" />
+        <activity android:name=".AdminUserRoleActivity" />
+        <activity android:name=".SplashScreen" />
+        <activity android:name=".MainActivity" />
+        <activity android:name=".SosHistoryActivity" />
+        <activity android:name=".DoctorPatientListActivity" />
+        <activity android:name=".PatientProgressActivity"
+            android:exported="true"/>
+        <activity android:name=".LanguageSelectionActivity"
+            android:exported="true"/>
+        <activity android:name=".VoiceBotActivity" />
+        <activity android:name=".AdminSosLogsActivity" />
+        <activity android:name=".DashboardActivity"/>
+        <activity android:name=".AddDoctorActivity" />
+        <activity android:name=".NewAppointmentActivity" />
+        <activity android:name=".AppointmentListActivity" />
+        <activity android:name=".CheckInActivity"/>
+        <activity android:name=".SosActivity"/>
+        <activity android:name=".SosContactsActivity" />
+        <activity android:name=".MedicineReminderActivity" />
+        <activity android:name=".LifeNotesActivity" />
+        <receiver android:name=".AlarmReceiver" />
+        <activity android:name=".AccountActivity" />
+        <!-- ✅ Chat Screen -->
+        <activity android:name=".ChatActivity" />
+
+        <!-- ✅ User Profile Screen -->
+        <activity android:name=".UserProfileActivity" />        <activity android:name=".ContactUsActivity" android:label="Contact Us" />
+        <receiver android:name=".CaregiverAlarmReceiver" android:exported="true"/>
+        <!-- Medicine Reminder List Activity -->
+        <activity android:name=".MedicineReminderListActivity"
+            android:label="Medicine Reminders"
+            android:theme="@style/Theme.AppCompat.DayNight"/>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths"/>
+        </provider>
+    </application>
+
+</manifest>

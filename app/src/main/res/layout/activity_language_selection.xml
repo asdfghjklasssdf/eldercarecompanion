@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- 🔹 Top AppBar -->
+    <LinearLayout
+        android:id="@+id/layoutAppBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:background="#4DB6AC"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/titleAppbar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Elder Care"
+            android:textColor="#ffffff"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnEmergency"
+            android:text="@string/button_emergency"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D32F2F"
+            android:layout_marginStart="8dp"
+            android:layout_width="48dp"
+            android:layout_height="48dp" />
+
+        <Button
+            android:id="@+id/btnLanguage"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="#B5C1C7"
+            android:text="@string/button_language"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- 🔹 Main Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <TextView
+            android:text="Select Language"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginBottom="24dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btnHindi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="हिंदी"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#4DB6AC"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnGujarati"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ગુજરાતી"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#4DB6AC"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnEnglish"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="English"
+            android:backgroundTint="#4DB6AC"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+</LinearLayout>

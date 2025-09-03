@@ -1,0 +1,268 @@
+<resources>
+    <!-- Gujarati Labels (Translated to Hindi) -->
+    <string name="label_name">नाम</string>
+    <string name="label_age">उम्र</string>
+    <string name="label_gender">लिंग</string>
+    <string name="label_email">ईमेल</string>
+    <string name="label_phone">फ़ोन</string>
+    <string name="label_role">भूमिका</string>
+    <string name="label_diseases">बीमारियाँ</string>
+    <string name="label_sos_number">SOS नंबर</string>
+    <string name="label_doctor_contact">डॉक्टर संपर्क</string>
+    <string name="label_birth_date">जन्म तिथि</string>
+    <string name="label_address">पता</string>
+    <string name="label_hospital">अस्पताल/क्लिनिक का नाम</string>
+    <string name="label_notes">नोट्स</string>
+    <string name="add_caregiver_reminder">देखभालकर्ता अनुस्मारक जोड़ें</string>
+    <string name="button_boxpro">पेटेंट प्रगति</string>
+    <string name="chatcomuu">चैट समुदाय</string>
+    <!-- App Bar -->
+    <string name="title_dashboard">डॉक्टर डैशबोर्ड</string>
+    <string name="button_emergency">🚨</string>
+    <string name="button_language">🌐</string>
+
+    <!-- Flipper Quotes -->
+    <string name="thought_1">🌟 सकारात्मक रहें, स्वस्थ रहें!</string>
+    <string name="thought_2">💪 हर दिन छोटे कदम बड़े बदलाव लाते हैं।</string>
+    <string name="thought_3">😊 मुस्कान सबसे अच्छी दवा है।</string>
+
+    <!-- Greeting and Tip -->
+    <string name="text_greeting">👋 शुभ प्रभात!</string>
+    <string name="text_date">9 जुलाई 2025</string>
+    <string name="text_tip">💡 सुझाव: हाइड्रेटेड रहें और नियमित रूप से चलें!</string>
+
+    <!-- Main Buttons -->
+    <string name="button_reminder">दवा\nअनुस्मारक</string>
+    <string name="button_box1">स्वास्थ्य\nनिगरानी</string>
+    <string name="button_box2">देखभालकर्ता\nसहायता</string>
+    <string name="button_box3">पोषण\nयुक्तियाँ</string>
+    <string name="button_box4">व्यायाम\nयोजनाएं</string>
+    <string name="button_checkin">＋</string>
+
+    <!-- Mood -->
+    <string name="text_feeling_question">आज आप कैसा महसूस कर रहे हैं?</string>
+    <string name="text_feelings">😊 😐 😟</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_home">होम</string>
+    <string name="nav_medicine">दवाइयाँ</string>
+    <string name="nav_calendar">कैलेंडर</string>
+    <string name="nav_users">उपयोगकर्ता</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <!-- Buttons -->
+    <string name="button_call_doctor">डॉक्टर को कॉल करें</string>
+    <string name="button_save">सहेजें</string>
+    <string name="button_send">भेजें</string>
+    <string name="button_save_sos">SOS संपर्क सहेजें</string>
+    <string name="button_save_reminder">अनुस्मारक सहेजें</string>
+    <string name="button_save_doctor">डॉक्टर सहेजें</string>
+    <string name="button_save1">सहेजें</string>
+    <string name="button_send1">भेजें</string>
+    <string name="button_set_goal">लक्ष्य सेट करें</string>
+    <string name="button_add_progress">10 मिनट प्रगति जोड़ें</string>
+
+    <!-- Titles -->
+    <string name="title_select_language">भाषा चुनें</string>
+    <string name="title_emergency_contact">आपातकालीन संपर्क</string>
+    <string name="title_manage_doctors_patients">👥 डॉक्टरों और मरीजों का प्रबंधन करें</string>
+    <string name="title_contact_us">संपर्क करें</string>
+    <string name="title_exercise_plans">🏋️ व्यायाम योजना</string>
+
+    <!-- Hints -->
+    <string name="hint_enter_email">ईमेल दर्ज करें</string>
+    <string name="hint_enter_phone">फ़ोन नंबर दर्ज करें</string>
+    <string name="hint_enter_name">पूरा नाम दर्ज करें</string>
+    <string name="hint_choose_date">तिथि चुनें</string>
+    <string name="hint_choose_time">समय चुनें</string>
+    <string name="hint_enter_address">पता दर्ज करें</string>
+    <string name="hint_enter_hospital_name">अस्पताल या क्लिनिक का नाम दर्ज करें</string>
+    <string name="hint_doctor_name">पूरा नाम दर्ज करें</string>
+    <string name="hint_phone">फ़ोन नंबर दर्ज करें</string>
+    <string name="hint_email">ईमेल दर्ज करें</string>
+    <string name="hint_address">पता दर्ज करें</string>
+    <string name="hint_hospital">अस्पताल या क्लिनिक का नाम दर्ज करें</string>
+    <string name="hint_notes">अतिरिक्त जानकारी दर्ज करें (जैसे समय, शुल्क)</string>
+    <string name="hint_medicine_name">दवा का नाम दर्ज करें</string>
+    <string name="hint_brand">ब्रांड दर्ज करें</string>
+    <string name="hint_form">जैसे टैबलेट, सिरप</string>
+    <string name="hint_disease">संबंधित बीमारी दर्ज करें</string>
+    <string name="hint_dose">जैसे 500 मि.ग्रा.</string>
+    <string name="hint_days">दिनों की संख्या दर्ज करें</string>
+    <string name="hint_goal_minutes">जैसे 30</string>
+    <string name="hint_mood">जैसे खुश, उदास</string>
+    <string name="hint_sugar">जैसे 110 mg/dL</string>
+    <string name="hint_bp">जैसे 120/80</string>
+    <string name="hint_pain">जैसे पीठ दर्द, नहीं</string>
+    <string name="hint_notes1">यहां कुछ महत्वपूर्ण जोड़ें</string>
+    <string name="hint_name">आपका नाम</string>
+    <string name="hint_email1">आपका ईमेल</string>
+    <string name="hint_message">आपका संदेश</string>
+
+    <!-- Form Labels -->
+    <string name="label_doctor_name">डॉक्टर का नाम</string>
+    <string name="label_specialization">विशेषज्ञता</string>
+    <string name="label_disease_treated">इलाज की गई बीमारी</string>
+    <string name="label_medicine_name">दवा का नाम</string>
+    <string name="label_brand">ब्रांड</string>
+    <string name="label_form">रूप</string>
+    <string name="label_disease">बीमारी</string>
+    <string name="label_dose">खुराक</string>
+    <string name="label_days">दिनों की संख्या</string>
+    <string name="label_select_time">समय चुनें</string>
+    <string name="label_enable_reminder">अनुस्मारक सक्षम करें</string>
+    <string name="label_enable_reminder1">रिमाइंडर सक्षम करें</string>
+    <string name="label_set_time">अनुस्मारक समय सेट करें</string>
+    <string name="label_date1">📅 दिनांक: %1$s</string>
+    <string name="label_patient1">📱 मरीज: %1$s</string>
+    <string name="label_contact1">☎️ संपर्क: %1$s</string>
+    <string name="label_suggested_workouts">सुझाए गए व्यायाम:</string>
+    <string name="label_set_goal">दैनिक लक्ष्य सेट करें (मिनट में):</string>
+    <string name="label_progress">प्रगति: 0/0 मिनट</string>
+
+    <!-- Spinners -->
+    <string name="specialization_prompt">विशेषज्ञता चुनें</string>
+    <string name="disease_prompt">बीमारी चुनें</string>
+
+    <!-- Errors -->
+    <string name="error_fill_all_fields">कृपया सभी फ़ील्ड भरें</string>
+    <string name="error_no_email_app">कोई ईमेल ऐप नहीं मिला</string>
+    <string name="error_phone_not_found">फ़ोन नंबर नहीं मिला</string>
+    <string name="error_user_data_not_found">उपयोगकर्ता जानकारी नहीं मिली</string>
+    <string name="error_failed_load_data">डेटा लोड करने में विफल</string>
+    <string name="error_failed_save">सहेजने में विफल</string>
+
+    <!-- Success / Toasts -->
+    <string name="success_reminder_saved">अनुस्मारक सफलतापूर्वक सहेजा गया</string>
+    <string name="toast_enter_task">कृपया कार्य दर्ज करें</string>
+    <string name="toast_reminder_saved">अनुस्मारक सहेजा गया</string>
+    <string name="toast_save_failed">सहेजने में विफल: %1$s</string>
+    <string name="toast_phone_missing">फ़ोन नंबर गायब है</string>
+
+    <!-- Check-in & Health -->
+    <string name="mood_today">आज का मूड</string>
+    <string name="sugar_level">शुगर स्तर</string>
+    <string name="blood_pressure">ब्लड प्रेशर</string>
+    <string name="body_pain">शारीरिक दर्द</string>
+    <string name="additional_notes">अतिरिक्त नोट्स</string>
+    <string name="submit_checkin">चेक-इन सबमिट करें</string>
+
+    <!-- Contact -->
+    <string name="contact_email">ईमेल: support@eldercare.com</string>
+    <string name="contact_phone">फ़ोन: +91-1234567890</string>
+
+    <!-- General -->
+    <string name="specialization">विशेषज्ञता</string>
+    <string name="disease_treated">इलाज की गई बीमारी</string>
+    <string name="email">ईमेल</string>
+    <string name="clinic_address">क्लिनिक का पता</string>
+    <string name="hospital_clinic_name">अस्पताल/क्लिनिक का नाम</string>
+    <string name="other_notes">अन्य जानकारी (जैसे समय, शुल्क)</string>
+    <string name="save_doctor">डॉक्टर सहेजें</string>
+
+    <!-- Other -->
+    <string name="text_choose_time">समय चुनने के लिए टैप करें</string>
+    <string name="text_total_calories">कुल कैलोरी: %1$d</string>
+    <string name="text_speak_now">अब बोलें</string>
+    <string name="text_meal_suggestions_default">• साबुत अनाज\n• फल और सब्जियाँ\n• लीन प्रोटीन</string>
+    <string name="text_workout_suggestions">• कुर्सी योग\n• हल्की सैर\n• हाथ उठाना\n• बैठकर पैर उठाना</string>
+
+    <string name="hint_blood_glucose">ब्लड ग्लूकोज़</string>
+    <string name="hint_bmi">बीएमआई</string>
+    <string name="hint_blood_pressure">रक्तचाप</string>
+    <string name="hint_cholesterol">कोलेस्ट्रॉल</string>
+    <string name="hint_age">आयु</string>
+    <string name="hint_weight">वजन</string>
+    <string name="hint_sleep">नींद के घंटे</string>
+    <string name="hint_activity">गतिविधि के घंटे</string>
+    <string name="hint_diet">आहार विवरण</string>
+    <string name="hint_family_history">पारिवारिक इतिहास</string>
+    <string name="button_save2">फायरबेस में सहेजें</string>
+    <string name="text_prediction">यहां भविष्यवाणी दिखाई देगी</string>
+
+    <string name="label_mood">मनोदशा</string>
+    <string name="label_sugar">शुगर</string>
+    <string name="label_bp">रक्तचाप</string>
+    <string name="label_pain">दर्द</string>
+
+    <string name="hint_address1">अपना पता दर्ज करें</string>
+    <string name="hint_hospital1">अस्पताल का नाम दर्ज करें</string>
+    <string name="button_submit_checkin">चेक-इन सबमिट करें</string>
+    <string name="hint_enter_task">कार्य दर्ज करें</string>
+
+    <string name="hint_blood_glucose1">रक्त ग्लूकोज</string>
+    <string name="hint_bmi1">बीएमआई</string>
+    <string name="hint_blood_pressure1">रक्तचाप</string>
+    <string name="hint_cholesterol1">कोलेस्ट्रॉल</string>
+    <string name="hint_age1">आयु</string>
+    <string name="button_load1">डेटा लोड करें</string>
+    <string name="button_save3">डेटा सहेजें</string>
+    <string name="button_predict1">जोखिम की भविष्यवाणी करें</string>
+    <string name="text_prediction1">यहां भविष्यवाणी दिखाई देगी</string>
+
+    <string name="step1_title_appointment">चरण 1: रोग चुनें</string>
+    <string name="step2_title_appointment">चरण 2: डॉक्टर चुनें</string>
+    <string name="step3_title_appointment">चरण 3: अपॉइंटमेंट विवरण</string>
+
+    <string name="appointment_label_name">आपका नाम</string>
+    <string name="appointment_hint_name">पूरा नाम दर्ज करें</string>
+
+    <string name="appointment_label_date">तारीख</string>
+    <string name="appointment_hint_date">तारीख चुनें</string>
+
+    <string name="fab_add_note">नोट जोड़ें</string>
+
+
+    <string name="appointment_label_time">समय</string>
+    <string name="appointment_hint_time">समय चुनें</string>
+
+    <string name="appointment_label_phone">फोन</string>
+    <string name="appointment_hint_phone">फोन नंबर दर्ज करें</string>
+
+    <string name="appointment_label_location">स्थान</string>
+    <string name="appointment_hint_location">स्थान दर्ज करें</string>
+
+    <string name="appointment_label_notes">टिप्पणियाँ</string>
+    <string name="appointment_hint_notes">कोई भी टिप्पणी</string>
+
+    <string name="appointment_label_reminder">रिमाइंडर</string>
+    <string name="appointment_label_emergency">आपातकालीन</string>
+
+    <string name="button_save_appointment">अपॉइंटमेंट सहेजें</string>
+
+    <string name="dashboard_title">🥗 पोषण डैशबोर्ड</string>
+    <string name="meal_heading">🍱 व्यक्तिगत भोजन सुझाव</string>
+    <string name="hint_health_condition">स्वास्थ्य स्थिति दर्ज करें (जैसे मधुमेह)</string>
+    <string name="button_get_meals">भोजन सुझाव प्राप्त करें</string>
+    <string name="nutrition_heading">📊 पोषण ट्रैकर</string>
+    <string name="hint_food_item">भोजन का नाम दर्ज करें (जैसे सेब)</string>
+    <string name="hint_calories">कैलोरी (जैसे 95)</string>
+    <string name="button_add_food">ट्रैकर में जोड़ें</string>
+    <string name="total_calories">कुल कैलोरी: 0</string>
+    <string name="recipes_heading">📖 स्वस्थ रेसिपी</string>
+    <string name="sample_recipes">• ओट्स के साथ केला और चिया\n• ग्रिल्ड चिकन सलाद\n• सब्जियों के साथ क्विनोआ</string>
+
+    <string name="sos">एसओएस</string>
+    <string name="edit_sos_contacts">एसओएस संपर्क संपादित करें</string>
+    <string name="normal_conference_call">📞 सामान्य कॉन्फ्रेंस कॉल</string>
+    <string name="call_primary">📞 प्राथमिक कॉल करें</string>
+    <string name="call_secondary">📞 द्वितीय कॉल करें</string>
+    <string name="call_doctor">📞 डॉक्टर को कॉल करें</string>
+    <string name="whatsapp_sos_broadcast">📲 व्हाट्सएप एसओएस प्रसारण</string>
+    <string name="emergency_contact_call">🚨 आपातकालीन संपर्क कॉल</string>
+    <string name="send_sos_sms">📩 एसओएस एसएमएस भेजें</string>
+    <string name="firebase_alert">📢 फायरबेस अलर्ट</string>
+
+    <string name="primary_contact">प्राथमिक संपर्क</string>
+    <string name="secondary_contact">द्वितीय संपर्क</string>
+    <string name="doctor_contact">डॉक्टर संपर्क</string>
+    <string name="emergency_contact">आपातकालीन संपर्क</string>
+    <string name="label_reminder_time">अनुस्मारक समय</string>
+    <string name="button_pick_time">समय चुनें</string>
+    <string name="hint_relation_example">रिश्ता (जैसे बहन)</string>
+    <string name="hint_relation_father">रिश्ता (जैसे पिता)</string>
+    <string name="hint_relation_doctor">रिश्ता (जैसे डॉक्टर)</string>
+    <string name="hint_relation_emergency">रिश्ता (जैसे एम्बुलेंस)</string>
+
+    <string name="btn_save_sos">SOS संपर्क सहेजें</string>
+</resources>

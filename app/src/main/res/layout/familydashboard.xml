@@ -1,0 +1,188 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#FFF0F0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- AppBar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:background="#ffffff"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/titleDashboard"
+            android:text="family"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content" />
+
+
+
+        <Button
+            android:id="@+id/btnEmergency"
+            android:text="🚨"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF5722"
+            android:layout_marginStart="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btnLanguage"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="#3F51B5"
+            android:text="🌐"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- Grid matching the image (3x2) -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:alignmentMode="alignMargins"
+        android:columnCount="2"
+        android:padding="16dp"
+        android:useDefaultMargins="true">
+
+        <!-- Card 1 - Medication Reminders -->
+        <Button
+            android:id="@+id/btnReminder"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/rounded_card_red"
+            android:text="Medication\nReminders"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Card 2 - Health Monitoring -->
+        <Button
+            android:id="@+id/btnBox1"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/rounded_card_light"
+            android:text="Health\nMonitoring"
+            android:textColor="#BDBDBD"
+            android:textSize="14sp" />
+
+        <!-- Card 3 - Caregiver Support -->
+        <Button
+            android:id="@+id/btnBox2"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/rounded_card_light"
+            android:text="Caregiver\nSupport"
+            android:textColor="#BDBDBD"
+            android:textSize="14sp" />
+
+        <!-- Card 4 - Nutrition Tips -->
+        <Button
+            android:id="@+id/btnBox3"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/rounded_card_light"
+            android:text="Nutrition\nTips"
+            android:textColor="#BDBDBD"
+            android:textSize="14sp" />
+
+        <!-- Card 5 - Exercise Plans -->
+        <Button
+            android:id="@+id/btnBox4"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/rounded_card_light"
+            android:text="Exercise\nPlans"
+            android:textColor="#BDBDBD"
+            android:textSize="14sp" />
+
+        <!-- Card 6 - Add button -->
+        <Button
+            android:id="@+id/btnCheckIn"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/rounded_fab"
+            android:text="＋"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp" />
+    </GridLayout>
+
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="100dp"
+        android:background="#E53935"
+        android:elevation="8dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp">
+
+        <!-- Icons (ImageViews) -->
+        <ImageView
+            android:id="@+id/nav_home"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="Home"
+            android:scaleType="centerInside"
+            android:src="@drawable/home"
+            android:tint="#000000" />
+
+        <ImageView
+            android:id="@+id/nav_medicine"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="Medicine"
+            android:scaleType="centerInside"
+            android:src="@drawable/medicine"
+            android:tint="#000000" />
+
+        <ImageView
+            android:id="@+id/nav_calendar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="Calendar"
+            android:scaleType="centerInside"
+            android:src="@drawable/appointment"
+            android:tint="#000000" />
+
+        <ImageView
+            android:id="@+id/nav_users"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="Users"
+            android:scaleType="centerInside"
+            android:src="@drawable/option"
+            android:tint="#000000" />
+
+        <ImageView
+            android:id="@+id/nav_settings"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="Settings"
+            android:scaleType="centerInside"
+            android:src="@drawable/account"
+            android:tint="#000000" />
+    </LinearLayout>
+
+</LinearLayout>

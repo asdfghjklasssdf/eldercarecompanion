@@ -1,0 +1,275 @@
+<resources>
+    <!-- Labels -->
+    <string name="label_name">Name</string>
+    <string name="label_age">Age</string>
+    <string name="label_gender">Gender</string>
+    <string name="label_role">Role</string>
+    <string name="label_diseases">Diseases</string>
+    <string name="label_sos_number">SOS Number</string>
+    <string name="label_doctor_contact">Doctor Contact</string>
+    <string name="label_birth_date">Birth Date</string>
+    <string name="label_doctor_name">Doctor Name</string>
+    <string name="label_specialization">Specialization</string>
+    <string name="label_disease_treated">Disease Treated</string>
+    <string name="label_phone">Phone Number</string>
+    <string name="label_email">Email</string>
+    <string name="label_address">Address</string>
+    <string name="label_hospital">Hospital/Clinic Name</string>
+    <string name="label_notes">Other Notes (e.g. timings, fees)</string>
+    <string name="button_boxpro">Patent Progress</string>
+    <string name="chatcomuu">Chat Community</string>
+
+    <string name="label_select_time">Select Time</string>
+    <string name="label_enable_reminder1">Enable Reminder</string>
+    <string name="label_date1">📅 Date: %1$s</string>
+    <string name="label_patient1">📱 Patient: %1$s</string>
+    <string name="label_contact1">☎️ Contact: %1$s</string>
+    <string name="label_mood">Mood Today</string>
+    <string name="label_sugar">Sugar Level</string>
+    <string name="label_bp">Blood Pressure</string>
+    <string name="label_pain">Body Pain</string>
+    <string name="label_set_time">Set Reminder Time</string>
+    <string name="label_set_goal">Set Daily Goal (in minutes):</string>
+    <string name="label_progress">Progress: 0/0 minutes</string>
+    <string name="label_suggested_workouts">Suggested Workouts:</string>
+
+    <!-- Hints -->
+    <string name="hint_enter_email">Enter email</string>
+    <string name="hint_enter_phone">Enter phone number</string>
+    <string name="hint_enter_name">Enter full name</string>
+    <string name="hint_choose_date">Choose date</string>
+    <string name="hint_choose_time">Choose time</string>
+    <string name="hint_enter_address">Enter address</string>
+    <string name="hint_enter_hospital_name">Enter hospital or clinic name</string>
+    <string name="hint_doctor_name">Enter full name</string>
+    <string name="hint_phone">Enter phone number</string>
+    <string name="hint_email">Enter email</string>
+    <string name="hint_address">Enter address</string>
+    <string name="hint_notes">Enter any additional info</string>
+
+    <string name="hint_goal_minutes">e.g. 30</string>
+    <string name="hint_mood">e.g. Happy, Sad</string>
+    <string name="hint_sugar">e.g. 110 mg/dL</string>
+    <string name="hint_bp">e.g. 120/80</string>
+    <string name="hint_pain">e.g. Back pain, None</string>
+    <string name="hint_notes1">Add anything important here</string>
+    <string name="hint_enter_task">Enter Task for Caregiver</string>
+    <string name="hint_name">Your Name</string>
+    <string name="hint_email1">Your Email</string>
+    <string name="hint_message">Your Message</string>
+
+    <!-- Buttons -->
+    <string name="button_call_doctor">Call Doctor</string>
+    <string name="button_save">Save</string>
+    <string name="button_send">Send</string>
+    <string name="button_save_sos">Save SOS Contacts</string>
+    <string name="button_emergency">🚨</string>
+    <string name="button_language">🌐</string>
+    <string name="button_reminder">Medication&#10;Reminders</string>
+    <string name="button_box1">Health&#10;Monitoring</string>
+    <string name="button_box2">Caregiver&#10;Support</string>
+    <string name="button_box3">Nutrition&#10;Tips</string>
+    <string name="button_box4">Exercise&#10;Plans</string>
+    <string name="button_checkin">＋</string>
+    <string name="button_save_doctor">Save Doctor</string>
+    <string name="button_save1">Save</string>
+    <string name="button_submit_checkin">Submit Check-In</string>
+    <string name="button_send1">Send</string>
+    <string name="button_set_goal">Set Goal</string>
+    <string name="button_add_progress">Add 10 Minutes Progress</string>
+
+    <!-- Titles -->
+    <string name="title_select_language">Select Language</string>
+    <string name="title_emergency_contact">Emergency Contact</string>
+    <string name="title_dashboard">Doctor Dashboard</string>
+    <string name="title_manage_doctors_patients">👥 Manage Doctors and Patients</string>
+    <string name="title_contact_us">Contact Us</string>
+    <string name="title_exercise_plans">🏋️ Exercise Plans</string>
+
+    <!-- Spinner Titles -->
+    <string name="specialization_prompt">Select Specialization</string>
+    <string name="disease_prompt">Select Disease</string>
+
+    <!-- Errors -->
+    <string name="error_fill_all_fields">Please fill all fields</string>
+    <string name="error_no_email_app">No email app found</string>
+    <string name="error_phone_not_found">Phone number not found</string>
+    <string name="error_user_data_not_found">User data not found</string>
+    <string name="error_failed_load_data">Failed to load user data</string>
+    <string name="error_failed_save">Failed to save</string>
+
+    <string name="mood_today">Mood Today</string>
+    <string name="sugar_level">Sugar Level</string>
+    <string name="blood_pressure">Blood Pressure</string>
+    <string name="body_pain">Body Pain</string>
+    <string name="additional_notes">Additional Notes</string>
+    <string name="submit_checkin">Submit Check-In</string>
+    <string name="hint_address1">Enter your address</string>
+    <string name="hint_hospital1">Enter hospital name</string>
+    <string name="add_caregiver_reminder">Add Caregiver Reminder</string>
+
+    <!-- Success -->
+    <string name="success_reminder_saved">Reminder Saved</string>
+
+    <!-- Toasts -->
+    <string name="toast_enter_task">Enter task</string>
+    <string name="toast_reminder_saved">Reminder Saved</string>
+    <string name="toast_save_failed">Failed to save</string>
+    <string name="toast_phone_missing">Phone number missing</string>
+
+    <!-- Flipper Quotes -->
+    <string name="thought_1">🌟 Stay positive, stay healthy!</string>
+    <string name="thought_2">💪 Small steps every day lead to big changes.</string>
+    <string name="thought_3">😊 A smile is the best medicine.</string>
+
+    <!-- Greeting and Tip -->
+    <string name="text_greeting">👋 Good Morning!</string>
+    <string name="text_date">9 July 2025</string>
+    <string name="text_tip">💡 Tip: Stay hydrated and take regular walks!</string>
+
+    <!-- Mood -->
+    <string name="text_feeling_question">How are you feeling today?</string>
+    <string name="text_feelings">😊 😐 😟</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_medicine">Medicine</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_users">Users</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Contact Info -->
+    <string name="contact_email">Email: support@eldercare.com</string>
+    <string name="contact_phone">Phone: +91-1234567890</string>
+
+    <!-- General Info -->
+    <string name="specialization">Specialization</string>
+    <string name="disease_treated">Disease Treated</string>
+    <string name="email">Email</string>
+    <string name="clinic_address">Clinic Address</string>
+    <string name="hospital_clinic_name">Hospital/Clinic Name</string>
+    <string name="other_notes">Other Notes (e.g. timings, fees)</string>
+    <string name="save_doctor">Save Doctor</string>
+    <string name="hint_hospital">Enter hospital name</string>
+    <string name="text_choose_time">Choose a time</string>
+    <string name="text_workout_suggestions">Workout suggestions</string>
+    <!-- Other Text -->
+    <string name="text_total_calories">Total Calories: %1$d</string>
+    <string name="text_speak_now">Speak now</string>
+    <string name="text_meal_suggestions_default">• Whole grains&#10;• Fruits and veggies&#10;• Lean proteins</string>
+
+    <string name="hint_blood_glucose">Blood Glucose</string>
+    <string name="hint_bmi">BMI</string>
+    <string name="hint_blood_pressure">Blood Pressure</string>
+    <string name="hint_cholesterol">Cholesterol</string>
+    <string name="hint_age">Age</string>
+    <string name="hint_weight">Weight</string>
+    <string name="hint_sleep">Sleep Hours</string>
+    <string name="hint_activity">Activity Hours</string>
+    <string name="hint_diet">Diet Description</string>
+    <string name="hint_family_history">Family History</string>
+    <string name="button_save2">Save</string>
+    <string name="text_prediction">Prediction </string>
+
+    <string name="hint_blood_glucose1">Blood Glucose</string>
+    <string name="hint_bmi1">BMI</string>
+    <string name="hint_blood_pressure1">Blood Pressure</string>
+    <string name="hint_cholesterol1">Cholesterol</string>
+    <string name="hint_age1">Age</string>
+    <string name="button_load1">Load Data</string>
+    <string name="button_save3">Save Data</string>
+    <string name="button_predict1">Predict Risk</string>
+    <string name="text_prediction1">Prediction will appear here</string>
+
+    <string name="label_medicine_name">Medicine Name</string>
+    <string name="hint_medicine_name">e.g. Paracetamol</string>
+
+    <string name="label_brand">Brand</string>
+    <string name="hint_brand">e.g. Crocin</string>
+
+    <string name="label_form">Form</string>
+    <string name="hint_form">Tablet, Syrup, etc.</string>
+
+    <string name="label_disease">Disease / Condition</string>
+    <string name="hint_disease">e.g. Fever</string>
+
+    <string name="label_dose">Dose</string>
+    <string name="hint_dose">e.g. 2 tablets</string>
+
+    <string name="label_days">Number of Days</string>
+    <string name="hint_days">e.g. 5</string>
+
+    <string name="label_reminder_time">Reminder Time</string>
+    <string name="button_pick_time">Pick Time</string>
+
+    <string name="label_enable_reminder">Enable Reminder</string>
+    <string name="button_save_reminder">Save Reminder</string>
+
+
+    <string name="step1_title_appointment">Step 1: Choose Illness</string>
+    <string name="step2_title_appointment">Step 2: Choose Doctor</string>
+    <string name="step3_title_appointment">Step 3: Appointment Details</string>
+
+    <string name="appointment_label_name">Your Name</string>
+    <string name="appointment_hint_name">Enter full name</string>
+
+    <string name="appointment_label_date">Date</string>
+    <string name="appointment_hint_date">Choose date</string>
+
+    <string name="fab_add_note">Add Note</string>
+
+
+    <string name="appointment_label_time">Time</string>
+    <string name="appointment_hint_time">Choose time</string>
+
+    <string name="appointment_label_phone">Phone</string>
+    <string name="appointment_hint_phone">Enter phone number</string>
+
+    <string name="appointment_label_location">Location</string>
+    <string name="appointment_hint_location">Enter location</string>
+
+    <string name="appointment_label_notes">Notes</string>
+    <string name="appointment_hint_notes">Any notes</string>
+
+    <string name="appointment_label_reminder">Reminder</string>
+    <string name="appointment_label_emergency">Emergency</string>
+
+    <string name="button_save_appointment">Save Appointment</string>
+
+    <string name="dashboard_title">🥗 Nutrition Dashboard</string>
+    <string name="meal_heading">🍱 Personalized Meal Suggestions</string>
+    <string name="hint_health_condition">Enter health condition (e.g., diabetes)</string>
+    <string name="button_get_meals">Get Meal Suggestions</string>
+    <string name="nutrition_heading">📊 Nutrition Tracker</string>
+    <string name="hint_food_item">Enter food item (e.g., Apple)</string>
+    <string name="hint_calories">Calories (e.g., 95)</string>
+    <string name="button_add_food">Add to Tracker</string>
+    <string name="total_calories">Total Calories: 0</string>
+    <string name="recipes_heading">📖 Healthy Recipes</string>
+    <string name="sample_recipes">• Oats with banana and chia\n• Grilled chicken salad\n• Quinoa with veggies</string>
+
+    <string name="sos">SOS</string>
+    <string name="edit_sos_contacts">Edit SOS Contacts</string>
+    <string name="normal_conference_call">📞 Normal Conference Call</string>
+    <string name="call_primary">📞 Call Primary</string>
+    <string name="call_secondary">📞 Call Secondary</string>
+    <string name="call_doctor">📞 Call Doctor</string>
+    <string name="whatsapp_sos_broadcast">📲 WhatsApp SOS Broadcast</string>
+    <string name="emergency_contact_call">🚨 Emergency Contact Call</string>
+    <string name="send_sos_sms">📩 Send SOS via SMS</string>
+    <string name="firebase_alert">📢 Firebase Alert</string>
+
+    <string name="primary_contact">Primary Contact</string>
+    <string name="secondary_contact">Secondary Contact</string>
+    <string name="doctor_contact">Doctor Contact</string>
+    <string name="emergency_contact">Emergency Contact</string>
+
+    <!-- Hints -->
+    <string name="hint_relation_example">Relation (e.g. Sister)</string>
+    <string name="hint_relation_father">Relation (e.g. Father)</string>
+    <string name="hint_relation_doctor">Relation (e.g. Doctor)</string>
+    <string name="hint_relation_emergency">Relation (e.g. Ambulance)</string>
+
+    <!-- Button -->
+    <string name="btn_save_sos">Save SOS Contacts</string>
+</resources>

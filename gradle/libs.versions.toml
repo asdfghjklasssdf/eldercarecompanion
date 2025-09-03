@@ -1,0 +1,99 @@
+[versions]
+agp = "8.10.0"
+androidActivation = "1.6.6"
+androidScalablevideoview = "1.0.4"
+androidScalablevideoviewVersion = "1.0.4"
+appcompatVersion = "1.6.1"
+compiler = "4.16.0"
+firebaseAuthVersion = "22.3.0"
+firebaseBom = "32.7.3"
+firebaseDatabaseKtx = "21.0.0"
+firebaseDatabaseVersion = "20.1.0"
+firebaseMessagingVersion = "23.0.0"
+firebaseStorage = "20.3.0"
+glide = "4.16.0"
+googleFirebaseAuth = "22.1.1"
+googleFirebaseDatabase = "20.3.0"
+googleFirebaseFirestore = "24.9.0"
+googleServices = "4.4.1"
+jitsi = "7.0.0"
+jitsiJitsiMeetSdk = "8.1.2"
+junit = "4.13.2"
+junitVersion = "1.2.1"
+espressoCore = "3.6.1"
+appcompat = "1.7.0"
+languageId = "17.0.4"
+material = "1.12.0"
+activity = "1.10.0"
+constraintlayout = "2.2.0"
+firebaseAuth = "23.2.1"
+firebaseFirestore = "25.1.4"
+materialVersion = "1.9.0"
+firebaseDatabase = "21.0.0"
+media3Exoplayer = "1.7.1"
+mpandroidchartVersion = "v3.1.0"
+picassoVersion = "2.71828"
+recyclerview = "1.4.0"
+firebaseMessaging = "24.1.1"
+kotlin = "2.0.21"
+coreKtx = "1.16.0"
+squareupPicasso = "2.8"
+sunAndroidMail = "1.6.6"
+tensorflowLite = "2.3.0"
+translate = "17.0.1"
+volley = "1.2.1"
+cardview = "1.0.0"
+
+[libraries]
+android-activation = { module = "com.sun.mail:android-activation", version.ref = "androidActivation" }
+android-scalablevideoview = { module = "com.yqritc:android-scalablevideoview", version = "placeholder" }
+android-scalablevideoview-v104 = { module = "com.yqritc:android-scalablevideoview", version = "1.3.1" }
+compiler = { module = "com.github.bumptech.glide:compiler", version.ref = "compiler" }
+firebase-analytics-ktx = { module = "com.google.firebase:firebase-analytics-ktx" }
+firebase-database-ktx = { module = "com.google.firebase:firebase-database-ktx", version.ref = "firebaseDatabaseKtx" }
+firebase-database-v2030 = { module = "com.google.firebase:firebase-database", version.ref = "googleFirebaseDatabase" }
+firebase-firestore-v2490 = { module = "com.google.firebase:firebase-firestore", version.ref = "googleFirebaseFirestore" }
+firebase-messaging-v2300 = { module = "com.google.firebase:firebase-messaging", version.ref = "firebaseMessagingVersion" }
+firebase-storage = { module = "com.google.firebase:firebase-storage", version.ref = "firebaseStorage" }
+glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
+jitsi-meet = { group = "org.jitsi.react", name = "jitsi-meet-sdk", version.ref = "jitsi" }
+appcompat-v161 = { module = "androidx.appcompat:appcompat", version.ref = "appcompatVersion" }
+firebase-analytics = { module = "com.google.firebase:firebase-analytics" }
+firebase-auth = { module = "com.google.firebase:firebase-auth"}
+firebase-auth-v2211 = { module = "com.google.firebase:firebase-auth", version.ref = "googleFirebaseAuth" }
+firebase-auth-v2230 = { module = "com.google.firebase:firebase-auth", version.ref = "firebaseAuthVersion" }
+firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebaseBom" }
+firebase-database-v2010 = { module = "com.google.firebase:firebase-database", version.ref = "firebaseDatabaseVersion" }
+firebase-firestore = { module = "com.google.firebase:firebase-firestore" }
+google-services = { module = "com.google.gms:google-services", version.ref = "googleServices" }
+jitsi-meet-sdk-v812 = { module = "org.jitsi.react:jitsi-meet-sdk", version.ref = "jitsiJitsiMeetSdk" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+language-id = { module = "com.google.mlkit:language-id", version.ref = "languageId" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+google-firebase-auth = { group = "com.google.firebase", name = "firebase-auth", version.ref = "firebaseAuth" }
+google-firebase-firestore = { group = "com.google.firebase", name = "firebase-firestore", version.ref = "firebaseFirestore" }
+material-v190 = { module = "com.google.android.material:material", version.ref = "materialVersion" }
+firebase-database = { group = "com.google.firebase", name = "firebase-database", version.ref = "firebaseDatabase" }
+media3-exoplayer = { module = "androidx.media3:media3-exoplayer", version.ref = "media3Exoplayer" }
+philjay-mpandroidchart = { module = "com.github.PhilJay:MPAndroidChart", version.ref = "mpandroidchartVersion" }
+picasso-v271828 = { module = "com.squareup.picasso:picasso", version.ref = "picassoVersion" }
+recyclerview = { group = "androidx.recyclerview", name = "recyclerview", version.ref = "recyclerview" }
+firebase-messaging = { group = "com.google.firebase", name = "firebase-messaging", version.ref = "firebaseMessaging" }
+core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+squareup-picasso = { module = "com.squareup.picasso:picasso", version.ref = "squareupPicasso" }
+sun-android-mail = { module = "com.sun.mail:android-mail", version.ref = "sunAndroidMail" }
+tensorflow-lite = { module = "org.tensorflow:tensorflow-lite", version.ref = "tensorflowLite" }
+translate = { module = "com.google.mlkit:translate", version.ref = "translate" }
+volley = { group = "com.android.volley", name = "volley", version.ref = "volley" }
+cardview = { group = "androidx.cardview", name = "cardview", version.ref = "cardview" }
+
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+google-services = { id = "com.google.gms.google-services", version = "4.4.1" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }

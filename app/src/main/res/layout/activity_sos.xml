@@ -1,0 +1,159 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFfff"
+    android:padding="0dp">
+
+    <!-- 🔹 Top AppBar -->
+    <LinearLayout
+        android:id="@+id/layoutAppBar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#4DB6AC"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/titleAppbar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SOS Center"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Scrollable Content Below AppBar -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="56dp"
+        android:padding="16dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <Button
+                android:id="@+id/btnSOS"
+                android:layout_width="wrap_content"
+                android:layout_height="103dp"
+                android:layout_marginBottom="32dp"
+                android:background="@drawable/round_button"
+                android:gravity="center"
+                android:text="@string/sos"
+                android:textColor="#FFFFFF"
+                android:textSize="32sp"
+                android:textStyle="bold" />
+
+            <GridLayout
+                android:id="@+id/gridButtons"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:rowCount="4"
+                android:alignmentMode="alignMargins"
+                android:rowOrderPreserved="false"
+                android:useDefaultMargins="true">
+
+                <Button
+                    android:id="@+id/btnConferenceCall"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/normal_conference_call"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#4DB6AC" />
+
+                <Button
+                    android:id="@+id/btnCallPrimary"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/call_primary"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#4DB6AC" />
+
+                <Button
+                    android:id="@+id/btnCallSecondary"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/call_secondary"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#4DB6AC" />
+
+                <Button
+                    android:id="@+id/btnCallDoctor"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/call_doctor"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#4DB6AC" />
+
+                <Button
+                    android:id="@+id/btnWhatsAppSOS"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/whatsapp_sos_broadcast"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#4DB6AC" />
+
+                <!-- Emergency button stays red -->
+                <Button
+                    android:id="@+id/btnCallEmergency"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/emergency_contact_call"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#4DB6AC" />
+
+                <Button
+                    android:id="@+id/btnSmsSOS"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/send_sos_sms"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#4DB6AC" />
+
+                <Button
+                    android:id="@+id/btnFirebaseMessage"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_columnWeight="1"
+                    android:text="@string/firebase_alert"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#4DB6AC" />
+
+            </GridLayout>
+
+            <!-- Bottom Spacing -->
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="100dp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Floating Action Button for editing contacts -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabEditContacts"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:contentDescription="@string/edit_sos_contacts"
+        app:srcCompat="@android:drawable/ic_menu_edit"
+        android:tint="#FFFFFF"
+        android:backgroundTint="#4DB6AC" />
+</FrameLayout>

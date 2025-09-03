@@ -1,0 +1,21 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#ffffff">
+    <!--  🔹 Top AppBar  -->
+    <LinearLayout android:id="@+id/layoutAppBar" android:layout_width="match_parent" android:layout_height="56dp" android:background="#4DB6AC" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="16dp" android:paddingEnd="16dp">
+        <!--  Title  -->
+        <TextView android:id="@+id/titleAppbar" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Elder Care" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"/>
+        <!--  Emergency Button  -->
+        <Button android:id="@+id/btnEmergency" android:layout_width="48dp" android:layout_height="48dp" android:text="@string/button_emergency" android:textColor="#FFFFFF" android:backgroundTint="#D32F2F" android:layout_marginStart="8dp"/>
+        <!--  Language Button  -->
+        <Button android:id="@+id/btnLanguage" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginStart="8dp" android:backgroundTint="#B5C1C7" android:text="@string/button_language" android:textColor="#FFFFFF"/>
+    </LinearLayout>
+    <!--  Content Below AppBar  -->
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="56dp" android:padding="16dp">
+        <TextView android:id="@+id/tvRemindersTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_marginTop="15dp" android:layout_marginBottom="4dp" android:text="Your Reminders" android:textColor="#4DB6AC" android:textSize="22sp" android:textStyle="bold"/>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_below="@id/tvRemindersTitle" android:layout_marginTop="6dp" android:background="#B0BEC5"/>
+        <!--  Light Gray  -->
+        <!--  RecyclerView  -->
+        <!--  Floating Action Button  -->
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/recyclerViewReminders" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/tvRemindersTitle" android:layout_marginTop="8dp" android:clipToPadding="false" android:paddingBottom="80dp" android:scrollbars="vertical"/>
+        <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@+id/fabAddReminder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" android:layout_margin="16dp" android:contentDescription="Add Reminder" android:src="@android:drawable/ic_input_add" app:backgroundTint="#4DB6AC" app:tint="@android:color/white"/>
+    </RelativeLayout>
+</FrameLayout>

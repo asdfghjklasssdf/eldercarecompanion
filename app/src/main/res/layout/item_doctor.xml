@@ -1,0 +1,99 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFF0F0"
+    android:layout_marginBottom="12dp"
+    android:elevation="2dp">
+
+    <!-- Doctor Name -->
+    <TextView
+        android:id="@+id/tvDoctorName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dr. Name"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#000000" />
+
+    <!-- Specialization -->
+    <TextView
+        android:id="@+id/tvDoctorSpecialization"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Specialization"
+        android:textSize="14sp"
+        android:textColor="#444444"
+        android:layout_marginTop="2dp" />
+
+    <!-- Disease Treated -->
+    <TextView
+        android:id="@+id/tvDoctorDisease"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Disease"
+        android:textSize="14sp"
+        android:textColor="#444444"
+        android:layout_marginTop="2dp" />
+
+    <!-- Hospital -->
+    <TextView
+        android:id="@+id/tvDoctorHospital"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hospital"
+        android:textSize="14sp"
+        android:textColor="#444444"
+        android:layout_marginTop="2dp" />
+
+    <!-- Notes -->
+    <TextView
+        android:id="@+id/tvDoctorNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Notes"
+        android:textSize="14sp"
+        android:textColor="#444444"
+        android:layout_marginTop="2dp" />
+
+    <!-- Phone -->
+    <TextView
+        android:id="@+id/tvDoctorPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Phone"
+        android:textSize="14sp"
+        android:textColor="#444444"
+        android:layout_marginTop="4dp" />
+
+    <!-- Email -->
+    <TextView
+        android:id="@+id/tvDoctorEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Email"
+        android:textSize="14sp"
+        android:textColor="#444444"
+        android:layout_marginTop="2dp" />
+
+    <!-- Address -->
+    <TextView
+        android:id="@+id/tvDoctorAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Address"
+        android:textSize="14sp"
+        android:textColor="#444444"
+        android:layout_marginTop="2dp" />
+
+    <!-- Call Button -->
+    <Button
+        android:id="@+id/btnCallDoctor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Call Doctor"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#4DB6AC"
+        android:textColor="#FFFFFF" />
+</LinearLayout>

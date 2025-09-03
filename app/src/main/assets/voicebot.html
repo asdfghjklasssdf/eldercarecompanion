@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Voice Bot</title>
+  <script src="https://cdn.botpress.cloud/webchat/v1/inject.js"></script>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    window.botpressWebChat.init({
+      botId: "sUG33",  // 🔁 Replace with your Botpress Bot ID
+      hostUrl: "https://cdn.botpress.cloud/webchat/v1",
+      messagingUrl: "https://messaging.botpress.cloud",
+      clientId: "sUG33", // 🔁 Same as above
+      botName: "Elder Companion",
+      showPoweredBy: false
+    });
+
+    // 🎤 Voice-to-Text Function
+    function startVoiceInput() {
+      const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SpeechRecognition) {
+        alert("Speech Recognition not supported in this browser.");
+        return;
+      }
+
+      const recognition = new SpeechRecognition();
+      recognition.lang = 'en-US';
+      recognition.interimResults = false;
+      recognition.maxAlternatives = 1;
+
+      recognition.onresult = function(event) {
+        const text = event.results[0][0].transcript;
+        window.botpressWebChat.sendEvent({
+          type: 'text',
+          text: text
+        });
+      };
+
+      recognition.onerror = function(e) {
+        console.error("Speech recognition error:", e.error);
+      };
+
+      recognition.start();
+    }
+  </script>
+</body>
+</html>

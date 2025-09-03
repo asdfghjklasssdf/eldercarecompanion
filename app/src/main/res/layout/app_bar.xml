@@ -1,0 +1,42 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutAppBar"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:background="#1976D2"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/titleAppbar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Elder Care"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Emergency Button -->
+    <Button
+        android:id="@+id/btnEmergency"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:backgroundTint="#D32F2F"
+        android:text="@string/button_emergency"
+        android:textColor="#FFFFFF" />
+
+    <!-- Language Button -->
+    <Button
+        android:id="@+id/btnLanguage"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:backgroundTint="#B5C1C7"
+        android:text="@string/button_language"
+        android:textColor="#FFFFFF" />
+</LinearLayout>
